@@ -4,7 +4,7 @@
 
 **Developer:** Bruce Irelan  
 **Platform:** Microsoft Copilot Studio  
-**Project Status:** Working AI Agent | Evaluated | Portfolio Documentation in Progress
+**Project Status:** Working AI Agent | Evaluated | Portfolio Case Study Published
 
 ## Executive Overview
 
@@ -58,8 +58,8 @@ The agent was evaluated using ten business-process scenarios.
 | Evaluation | Result |
 |---|---|
 | Initial Answer Quality | 90% (9/10) |
-| Subsequent Answer Quality | 80% (8/10) |
-| Custom Automation Quality | 100% (10/10) |
+| Second Answer Quality | 80% (8/10) |
+| Custom P01 Automation Quality | 100% (10/10) |
 
 The custom evaluation assessed practical automation recommendations, business relevance, risk awareness, and responsible handling of uncertainty.
 
