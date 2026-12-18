@@ -27,6 +27,8 @@ The three reported evaluations were Initial Answer Quality, Second Answer Qualit
 
 These are the documented results for the reported ten-scenario evaluations. They describe a limited evaluation set and should not be interpreted as a production accuracy rate.
 
+The [evaluation screenshot](evidence/P01-Evaluation-Results.png) shows Answer Quality at 80% and P01 Automation Quality at 100% across ten evaluation scenarios. It supports the second evaluation run only; it does not support the initial 90% run.
+
 ## 4. Observed Failures
 
 The reported failures in the default Answer Quality evaluations concerned insufficient source grounding. The specific scenarios, answers, and sources involved were not provided, so this document does not attribute the failures to particular test cases or make claims about their causes beyond that reported failure mode.
@@ -41,7 +43,7 @@ The repository's existing project documentation describes Microsoft Learn as a c
 
 ## 6. Limitations and Evidence Status
 
-The scores and failure summary above are the evaluation results provided for this document. Supporting test transcripts, screenshots, execution logs, raw score reports, and per-scenario records have not been uploaded with this document and are not present in the repository. The results are therefore documented, but cannot be independently reproduced or verified from the evidence currently available here.
+The scores and failure summary above are the evaluation results provided for this document. A screenshot supporting the second evaluation run is included at [evidence/P01-Evaluation-Results.png](evidence/P01-Evaluation-Results.png); it does not support the initial 90% run. Supporting test transcripts, execution logs, raw score reports, and per-scenario records have not been uploaded with this document and are not present in the repository. The results are therefore documented, but cannot be independently reproduced or verified from the evidence currently available here.
 
 The available information also does not specify the scenario set, evaluation rubric, pass thresholds, evaluator, or whether the same scenarios and conditions were used for each evaluation. The ten-scenario sample is limited and does not establish performance across other processes, users, or production conditions.
 
