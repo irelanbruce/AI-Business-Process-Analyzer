@@ -27,7 +27,10 @@ The three reported evaluations were Initial Answer Quality, Second Answer Qualit
 
 These are the documented results for the reported ten-scenario evaluations. They describe a limited evaluation set and should not be interpreted as a production accuracy rate.
 
-The [evaluation screenshot](evidence/P01-Evaluation-Results.png) shows Answer Quality at 80% and P01 Automation Quality at 100% across ten evaluation scenarios. It supports the second evaluation run only; it does not support the initial 90% run.
+- [P01 Initial Evaluation 90](evidence/P01-Initial-Evaluation-90.png) provides visual evidence for the Initial Answer Quality result of 90% (9/10).
+- [P01 Evaluation Results](evidence/P01-Evaluation-Results.png) provides visual evidence for the Second Answer Quality result of 80% (8/10) and the Custom P01 Automation Quality result of 100% (10/10).
+
+The screenshots provide visual evidence of the reported evaluation results, but they do not independently establish production accuracy. They are not a substitute for representative test data, complete transcripts or logs, or validation under realistic operating conditions.
 
 ## 4. Observed Failures
 
@@ -43,7 +46,7 @@ The repository's existing project documentation describes Microsoft Learn as a c
 
 ## 6. Limitations and Evidence Status
 
-The scores and failure summary above are the evaluation results provided for this document. A screenshot supporting the second evaluation run is included at [evidence/P01-Evaluation-Results.png](evidence/P01-Evaluation-Results.png); it does not support the initial 90% run. Supporting test transcripts, execution logs, raw score reports, and per-scenario records have not been uploaded with this document and are not present in the repository. The results are therefore documented, but cannot be independently reproduced or verified from the evidence currently available here.
+The scores and failure summary above are the evaluation results provided for this document. Visual evidence for the initial and subsequent evaluation runs is included at [evidence/P01-Initial-Evaluation-90.png](evidence/P01-Initial-Evaluation-90.png) and [evidence/P01-Evaluation-Results.png](evidence/P01-Evaluation-Results.png). Supporting test transcripts, execution logs, raw score reports, and per-scenario records have not been uploaded with this document and are not present in the repository. The screenshots do not independently establish production accuracy, and the results cannot be independently reproduced or verified from the evidence currently available here.
 
 The available information also does not specify the scenario set, evaluation rubric, pass thresholds, evaluator, or whether the same scenarios and conditions were used for each evaluation. The ten-scenario sample is limited and does not establish performance across other processes, users, or production conditions.
 
